@@ -1,6 +1,6 @@
 @extends('layouts.auth')
 
-@section('title', 'Login — Leave Management System')
+@section('title', 'Login - Leave Management System')
 
 @section('card')
     <div class="auth-brand">
